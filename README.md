@@ -2,6 +2,12 @@
 
 # InvoiceExtract
 
+> **This project now lives inside [InvoiceMind](https://github.com/maxprogerit/InvoiceMind-AI).**
+> Its history was imported there with `git subtree` (directory `extract-service/`), where it became the internal
+> extraction service of the accounts-payable product: the `Decimal` money type and the deterministic validator from
+> here are used there, while files, deduplication, review and approvals moved into the Spring Boot backend. This
+> repository is kept as the standalone version (with its own React UI) and is no longer developed.
+
 Upload an invoice (PDF or image) → text extraction / OCR → LLM structured extraction → deterministic
 validation → PostgreSQL → JSON API, plus a small web UI.
 
